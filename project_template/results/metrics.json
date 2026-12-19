@@ -1,0 +1,20 @@
+{
+  "metric": "f1",
+  "baseline": 0.49,
+  "ai_solution": 0.667,
+  "all_metrics": {
+    "baseline (no AI)": {
+      "accuracy": 0.856,
+      "precision": 0.424,
+      "recall": 0.581,
+      "f1": 0.49
+    },
+    "AI solution": {
+      "accuracy": 0.936,
+      "precision": 0.885,
+      "recall": 0.535,
+      "f1": 0.667
+    }
+  },
+  "test_set_description": "360 rows from course demo data (make_pump_data); split: random stratified, seed 0"
+}
