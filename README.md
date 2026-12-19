@@ -45,3 +45,22 @@ data, not measurements. Regenerate the CSVs with `python datasets/make_datasets.
 ```bash
 python tools/check_submission.py path/to/team_project --execute
 ```
+
+## Slide decks (Claude artifacts, private to the instructor until shared)
+
+| Week | Topic | Deck |
+|---|---|---|
+| 1 | AI in engineering | https://claude.ai/artifact/3fpKD1UMhMpuiyvMmKjjb1 |
+| 2 | How AI works | https://claude.ai/artifact/UQZqyV87NJmyKt6sMcTkWx |
+| 3 | Prompt design and AI-assisted problem solving | https://claude.ai/artifact/K5ueCfuk3rjoGiEq5HkN9F |
+| 4 | AI for research and technical documentation | https://claude.ai/artifact/2kYwk3DbXKyBg4ZthQkELe |
+| 5 | Engineering data | https://claude.ai/artifact/LZ53kA4Haf9wiacCxZ5Jgq |
+| 6 | Supervised learning | https://claude.ai/artifact/GHdg7b36hY77VxLnVvBvEY |
+| 7 | Evaluation I: metrics and baselines | https://claude.ai/artifact/HpyGLUt7XQMvSaR3Bkf93L |
+| 8 | Unsupervised learning, anomaly detection and midterm | https://claude.ai/artifact/Lswrhuy3r3xZnwSvyjmUDT |
+| 9 | Evaluation II: testing LLM outputs | https://claude.ai/artifact/3gtRzxm2V4gnaiE8goFipK |
+| 10 | AI-assisted design and simulation | https://claude.ai/artifact/QG2Anj4NdLSrDgJjhH3rWQ |
+| 11 | Multimodal AI: signals and images | https://claude.ai/artifact/54LjU5aMDQf1fPMCe6mift |
+| 12 | RAG assistants and agents | https://claude.ai/artifact/N9LKQ88Bv4wpKhSfa6v7DN |
+| 13 | Responsible engineering AI | https://claude.ai/artifact/HBkdqnrEGv5YX4ca7gSng3 |
+| 14 | Project demonstrations and oral defense | https://claude.ai/artifact/HpWHqhRFnyGFZkUJ4eSiR3 |
